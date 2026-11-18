@@ -1,8 +1,3 @@
-// "Pristatymas" (Pavardenis diploma defence) rewritten from Pristatymas.odp
-// using the OLD KTU style (ktu-old.typ), light variant, as in the original ODP.
-//
-// Compile:  typst compile --font-path <folder with Arial TTFs> pristatymas-old.typ
-
 #import "@local/ktu-touying:0.1.0": *
 #import themes.ktu-old: *
 
