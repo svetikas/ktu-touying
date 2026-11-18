@@ -1,0 +1,12 @@
+[package]
+name = "ktu-touying"
+version = "0.1.0"
+compiler = "0.15.0"
+entrypoint = "lib.typ"
+authors = ["Dominykas Svetikas <https://svetikas.lt>"]
+license = "MIT"
+description = "KTU Touying templates for use in presentations."
+
+[template]
+path = "template"
+entrypoint = "slides.typ"
